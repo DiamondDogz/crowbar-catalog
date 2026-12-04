@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:11:08+00:00",
+  "generatedAt": "2026-12-04T16:05:39+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
@@ -332,7 +332,7 @@
       "linux": {
         "repo": "HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT",
         "maintainer": "HekamiAeon",
-        "stars": 33,
+        "stars": 34,
         "launch": "ps4rt-launch",
         "badges": [],
         "beta": {
@@ -737,7 +737,7 @@
       "windows": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 617,
+        "stars": 619,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -892,7 +892,7 @@
       "linux": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 617,
+        "stars": 619,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1049,7 +1049,7 @@
       "windows": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 239,
+        "stars": 241,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1156,7 +1156,7 @@
       "linux": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 239,
+        "stars": 241,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1265,7 +1265,7 @@
       "windows": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 158,
+        "stars": 159,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1312,7 +1312,7 @@
       "linux": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 158,
+        "stars": 159,
         "launch": "trg",
         "badges": [
           "trophies"
