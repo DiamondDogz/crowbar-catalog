@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:13:25+00:00",
+  "generatedAt": "2026-12-05T04:29:26+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
@@ -737,7 +737,7 @@
       "windows": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 620,
+        "stars": 621,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -892,7 +892,7 @@
       "linux": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 620,
+        "stars": 621,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1049,7 +1049,7 @@
       "windows": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 243,
+        "stars": 244,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1156,7 +1156,7 @@
       "linux": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 243,
+        "stars": 244,
         "launch": "trg",
         "badges": [
           "trophies"
