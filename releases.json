@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:35:08+00:00",
+  "generatedAt": "2026-12-06T02:44:24+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
@@ -1049,7 +1049,7 @@
       "windows": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 244,
+        "stars": 245,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1156,7 +1156,7 @@
       "linux": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 244,
+        "stars": 245,
         "launch": "trg",
         "badges": [
           "trophies"
