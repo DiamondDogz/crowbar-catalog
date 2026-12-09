@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:56:42+00:00",
+  "generatedAt": "2026-12-09T05:30:42+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
@@ -737,7 +737,7 @@
       "windows": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 653,
+        "stars": 654,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -892,7 +892,7 @@
       "linux": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 653,
+        "stars": 654,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1049,7 +1049,7 @@
       "windows": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 247,
+        "stars": 248,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1156,7 +1156,7 @@
       "linux": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 247,
+        "stars": 248,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1265,7 +1265,7 @@
       "windows": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 170,
+        "stars": 171,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1312,7 +1312,7 @@
       "linux": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 170,
+        "stars": 171,
         "launch": "trg",
         "badges": [
           "trophies"
