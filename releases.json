@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T01:59:24+00:00",
+  "generatedAt": "2026-12-11T17:58:53+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
         "repo": "DiamondDogz/Sakura-Wars-PS4RT-Windows",
         "maintainer": "DiamondDogz",
-        "stars": 55,
+        "stars": 56,
         "launch": "ps4rt-launch",
         "badges": [
           "pause",
@@ -164,7 +164,7 @@
       "linux": {
         "repo": "HekamiAeon/Sakura-Wars-PS4RT",
         "maintainer": "HekamiAeon",
-        "stars": 49,
+        "stars": 50,
         "launch": "ps4rt-launch",
         "badges": [
           "trophies"
@@ -640,7 +640,7 @@
       "windows": {
         "repo": "DiamondDogz/GBO-Code-Fairy-PS4RT-Windows",
         "maintainer": "DiamondDogz",
-        "stars": 15,
+        "stars": 16,
         "launch": "crowbar-json",
         "badges": [
           "trophies"
@@ -749,7 +749,7 @@
       "windows": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 669,
+        "stars": 670,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -904,7 +904,7 @@
       "linux": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 669,
+        "stars": 670,
         "launch": "trg",
         "badges": [
           "trophies"
