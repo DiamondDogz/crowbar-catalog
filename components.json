@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T17:29:12Z",
+  "generatedAt": "2026-12-14T23:17:53Z",
   "video": {
     "windows": {
-      "version": "20261207",
-      "file": "mpv-x86_64-20261207-git-afd386480c.7z",
-      "url": "https://github.com/shinchiro/mpv-winbuild-cmake/releases/download/20261207/mpv-x86_64-20261207-git-afd386480c.7z",
-      "size": 34510202,
-      "sha256": "891dd25ac674a7b7c05f460ed4256f6bf5eec2fca80fc61f844b87bff80b3879",
+      "version": "20261210",
+      "file": "mpv-x86_64-20261210-git-afd386480c.7z",
+      "url": "https://github.com/shinchiro/mpv-winbuild-cmake/releases/download/20261210/mpv-x86_64-20261210-git-afd386480c.7z",
+      "size": 34578079,
+      "sha256": "f91b579ecbbf620c7dcd4de100e5a79589fb5ea224e9d2e95c78c792d5eea63a",
       "exe": "mpv.exe",
       "source": "https://github.com/shinchiro/mpv-winbuild-cmake",
       "license": "GPL-2.0-or-later"
