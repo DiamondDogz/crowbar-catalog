@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T14:55:35+00:00",
+  "generatedAt": "2026-12-14T05:31:11+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
         "repo": "DiamondDogz/Sakura-Wars-PS4RT-Windows",
         "maintainer": "DiamondDogz",
-        "stars": 56,
+        "stars": 57,
         "launch": "ps4rt-launch",
         "badges": [
           "pause",
@@ -237,7 +237,7 @@
       "windows": {
         "repo": "Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT",
         "maintainer": "Hoverbike51",
-        "stars": 59,
+        "stars": 61,
         "launch": "native-play",
         "badges": [
           "trophies"
@@ -415,7 +415,7 @@
       "windows": {
         "repo": "DiamondDogz/Valkyria-Revolution-PS4RT-Windows",
         "maintainer": "DiamondDogz",
-        "stars": 29,
+        "stars": 31,
         "launch": "ps4rt-run",
         "badges": [
           "trophies"
@@ -749,7 +749,7 @@
       "windows": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 680,
+        "stars": 685,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -904,7 +904,7 @@
       "linux": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 680,
+        "stars": 685,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1061,7 +1061,7 @@
       "windows": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 252,
+        "stars": 255,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1168,7 +1168,7 @@
       "linux": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 252,
+        "stars": 255,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1277,7 +1277,7 @@
       "windows": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 177,
+        "stars": 178,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1324,7 +1324,7 @@
       "linux": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 177,
+        "stars": 178,
         "launch": "trg",
         "badges": [
           "trophies"
