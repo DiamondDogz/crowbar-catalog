@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T23:24:49+00:00",
+  "generatedAt": "2026-12-15T16:57:00+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
         "repo": "DiamondDogz/Sakura-Wars-PS4RT-Windows",
         "maintainer": "DiamondDogz",
-        "stars": 58,
+        "stars": 59,
         "launch": "ps4rt-launch",
         "badges": [
           "pause",
@@ -415,7 +415,7 @@
       "windows": {
         "repo": "DiamondDogz/Valkyria-Revolution-PS4RT-Windows",
         "maintainer": "DiamondDogz",
-        "stars": 32,
+        "stars": 34,
         "launch": "ps4rt-run",
         "badges": [
           "trophies"
@@ -1061,7 +1061,7 @@
       "windows": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 255,
+        "stars": 256,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1168,7 +1168,7 @@
       "linux": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 255,
+        "stars": 256,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1277,7 +1277,7 @@
       "windows": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 179,
+        "stars": 180,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1324,7 +1324,7 @@
       "linux": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 179,
+        "stars": 180,
         "launch": "trg",
         "badges": [
           "trophies"
