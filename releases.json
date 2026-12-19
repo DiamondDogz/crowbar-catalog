@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:42:29+00:00",
+  "generatedAt": "2026-12-19T23:31:16+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
@@ -1277,7 +1277,7 @@
       "windows": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 181,
+        "stars": 182,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1324,7 +1324,7 @@
       "linux": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 181,
+        "stars": 182,
         "launch": "trg",
         "badges": [
           "trophies"
