@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T20:54:18+00:00",
+  "generatedAt": "2026-12-28T18:10:14+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
@@ -749,7 +749,7 @@
       "windows": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 719,
+        "stars": 722,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -904,7 +904,7 @@
       "linux": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 719,
+        "stars": 722,
         "launch": "trg",
         "badges": [
           "trophies"
