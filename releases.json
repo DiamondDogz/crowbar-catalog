@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T09:23:43+00:00",
+  "generatedAt": "2026-12-29T17:28:49+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
@@ -415,7 +415,7 @@
       "windows": {
         "repo": "DiamondDogz/Valkyria-Revolution-PS4RT-Windows",
         "maintainer": "DiamondDogz",
-        "stars": 35,
+        "stars": 36,
         "launch": "ps4rt-run",
         "badges": [
           "trophies"
@@ -510,7 +510,7 @@
       "linux": {
         "repo": "HekamiAeon/valkyria-revolution-ps4rt",
         "maintainer": "HekamiAeon",
-        "stars": 18,
+        "stars": 19,
         "launch": "ps4rt-launch",
         "badges": [],
         "beta": {
@@ -749,7 +749,7 @@
       "windows": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 726,
+        "stars": 727,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -904,7 +904,7 @@
       "linux": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 726,
+        "stars": 727,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1061,7 +1061,7 @@
       "windows": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 265,
+        "stars": 266,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1180,7 +1180,7 @@
       "linux": {
         "repo": "saulob/odin-sphere-leifthrasir-pc",
         "maintainer": "saulob",
-        "stars": 265,
+        "stars": 266,
         "launch": "trg",
         "badges": [
           "trophies"
