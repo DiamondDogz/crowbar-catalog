@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T19:45:46+00:00",
+  "generatedAt": "2027-01-01T00:58:28+00:00",
   "games": {
     "sakura-wars": {
       "windows": {
@@ -749,7 +749,7 @@
       "windows": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 731,
+        "stars": 730,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -904,7 +904,7 @@
       "linux": {
         "repo": "saulob/dragons-crown-pro-pc",
         "maintainer": "saulob",
-        "stars": 731,
+        "stars": 730,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1301,7 +1301,7 @@
       "windows": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 185,
+        "stars": 184,
         "launch": "trg",
         "badges": [
           "trophies"
@@ -1348,7 +1348,7 @@
       "linux": {
         "repo": "saulob/13-sentinels-aegis-rim-pc",
         "maintainer": "saulob",
-        "stars": 185,
+        "stars": 184,
         "launch": "trg",
         "badges": [
           "trophies"
